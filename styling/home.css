@@ -1,0 +1,126 @@
+.home-section {
+    background-color: #fef8b8;
+    width: 100%;
+    padding: 140px 20px 60px; 
+}
+.home-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 40px;
+    max-width: 1100px; 
+    margin: 0 auto;    
+}
+.left-home{
+    width: 50%;
+}
+.left-home .trend-badge{
+    display: inline-block;
+    background-color: black;
+    color: white;
+    font-size: 14px;
+    font-weight: bold;
+    padding: 6px 12px;
+    margin-bottom: 24px;
+    border: 2px solid black;
+    box-shadow: 3px 3px 0px #000;
+}
+.left-home h2{
+    font-size: 55px;
+    font-family: Arial, sans-serif;
+    line-height: 1.1;
+    font-weight: 800;
+    color: black;
+    text-shadow: 3px 3px 0px #000c;
+    margin-bottom: 25px;
+}
+.left-home .part1-h{
+    color: red;
+    text-shadow: 3px 3px 0px #000c;
+}
+.left-home .part2-h{
+    color: blue;
+    text-shadow: 3px 3px 0px #000c;
+}
+.left-home p{
+    border: 2px solid black;
+    padding: 16px;
+    background-color: white;
+    color: black;
+    margin-bottom: 32px;
+    font-size: 18px;
+    line-height: 1.4;
+    font-weight: 500;
+    box-shadow: 4px 4px 0px #000c;
+    max-width: 450px;
+}
+.btns-section{
+    display: flex;
+    gap: 20px;
+}
+.btns-section .btn-1{
+    background-color: black;
+    color: white;
+    font-size: 16px;
+    font-weight: bold;
+    line-height: 1.4;
+    padding: 14px 24px;
+    border: 3px solid black;
+    box-shadow: 4px 4px 0px #000c;
+    transition: 0.2s;
+}
+
+.btns-section .btn-2{
+    background-color: white;
+    color: black;
+    font-size: 16px;
+    font-weight: bold;
+    line-height: 1.4;
+    padding: 14px 24px;
+    border: 3px solid black;
+    box-shadow: 4px 4px 0px #000c;
+    transition: 0.2s;
+}
+
+.btns-section button:hover{
+    transform: translate(-2px,-2px);
+    box-shadow: 6px 6px 0px #000c;
+}
+.right-home{
+    width: 45%;
+    display: flex;
+    justify-content: flex-end;
+}
+.img-wrapper{
+    position: relative;
+    width: 100%;
+    max-width: 420px;
+}
+
+.img-wrapper span{
+    background-color: red;
+    top: -12px;
+    right: 15px;
+    color: white;
+    font-size: 14px;
+    font-weight: bold;
+    padding: 6px 16px;
+    box-shadow: 3px 3px 0px #000c;
+    position: absolute;
+    border: 3px solid black;
+    transform: rotate(5deg);
+    z-index: 10;
+}
+.img-wrapper img{
+    border: 3px solid black;
+    width: 100%;
+    object-fit: cover;
+    box-shadow: 5px 5px 0px #000;
+    transform: rotate(2deg);
+    transition: 0.4s;
+    display: block;
+}
+
+.img-wrapper img:hover{
+    transform: rotate(0deg) scale(1.02);
+}

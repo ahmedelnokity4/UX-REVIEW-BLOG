@@ -1,0 +1,172 @@
+.authors-section{
+    background-color: yellow;
+    padding: 40px 20px;
+    width: 100%;
+}
+
+.authors-container{
+    margin: auto;
+    max-width: 1000px;   
+}
+
+.authors-header{
+    text-align: center;
+}
+
+.header-line{
+    width: 60px;          
+    height: 4px;          
+    background-color: black; 
+    margin: 15px auto 0;  
+    border-radius: 2px;
+    transform: rotate(-4deg);
+}
+
+.authors-header h2{
+    font-weight: 800;
+    line-height: 1.6;
+    padding: 8px 0px;
+}
+
+.authors-list{
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    align-items: stretch;
+    margin-top: 30px;
+}
+
+.author-card{
+    position: relative;
+    border: 3px solid black;
+    box-shadow: 6px 6px 0 #000;
+    padding: 35px 25px 25px;
+    text-align: center;
+    width: 33.3%;
+    font-family: Arial, sans-serif;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;}
+
+.author-card .badge{
+    position: absolute;
+    top: 15px;
+    right: 15px;
+    color: white;
+    font-weight: bold;
+    font-size: 11px;
+    padding: 4px 10px;
+    transform: rotate(8deg);
+    border: 2px solid black;
+    box-shadow: 2px 2px 0 #000;
+    display: inline-block;
+}
+
+.author-pic img{
+    width: 130px;
+    height: 130px;
+    border: 3px solid black;
+    margin-bottom: 15px;
+    object-fit: cover;
+}
+
+.author-socials {
+    display: flex;
+    gap: 12px;
+    justify-content: center;
+    margin-top: auto; 
+}
+
+.author-socials a{
+    display: flex;
+    width: 50px;
+    height: 50px;
+    border: 2px solid black;
+    align-items: center;
+    justify-content: center;
+    background-color: black;
+    box-shadow: 3px 3px 0px #000;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.author-socials a img {
+    width: 20px;         
+    height: 20px;
+    object-fit: contain;  
+}
+.author-socials a:hover{
+    transform: translate(-3px, -3px);
+    box-shadow: 6px 6px 0px #000;
+}
+
+.author-card:hover{
+    transform: translateY(-6px);
+    box-shadow: 10px 10px 0px #000;
+}
+
+.author-card.yellow-card{
+    background-color: rgba(255, 255, 0, 0.682);
+}
+
+.author-card.green-card{
+    background-color: greenyellow;
+}
+
+.author-card.purple-card{
+    background-color: #f3e8ff;
+}
+
+.author-card.yellow-card .badge {
+    background-color: #ff3b30;
+}
+
+.author-card.green-card .badge {
+    background-color: #2563eb; 
+}
+
+.author-card.purple-card .badge {
+    background-color: #a855f7;
+}
+
+.author-socials a.tw-btn:hover {
+    background-color: #1da1f2;
+    border-color: black;
+}
+
+.author-socials a.li-btn:hover {
+    background-color: #0a66c2;
+    border-color: black;
+}
+
+.author-socials a.insta-btn:hover {
+    background-color: #e4405f;
+    border-color: black;
+}
+
+.author-info h3, 
+.author-info h2 {
+    font-size: 22px;
+    font-weight: 800;
+    margin-top: 15px;
+    margin-bottom: 6px;
+    letter-spacing: 0.5px;
+}
+
+.author-info span {
+    display: block;
+    font-size: 13px;
+    font-weight: 700;
+    color: #4a5568;
+    margin-bottom: 16px;
+}
+
+.author-info p {
+    font-size: 13px;
+    font-weight: 500;
+    line-height: 1.5; 
+    color: #1a202c;
+    margin-bottom: 20px;
+    padding: 0 5px; 
+}
